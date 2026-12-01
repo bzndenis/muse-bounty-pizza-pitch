@@ -15,4 +15,4 @@ Protein sanity: flour ~36g + yoghurt ~15g + chicken ~62g + mozzarella ~33g + cot
 
 ## Status
 
-Entry text ready. Submit path (CLI init/commit/push) has been repeatedly flagged by the execution-risk check on the previous one-liners today — see scan report 2026-12-01. Manual submit by Denis via website if the CLI step is flagged again.
+SUBMITTED 1 Dec 2026 21:48 WIB — receipt id 01a23213-d30c-77c6-963e-89fa3fd952b5, commit 6771031070cfc2f745fca48b144fdad715a683c2, payout wallet xmdc6uZt9KpQRwTMEBShUC2YJZYhqw6U1PM7NefvXeq. Server: "entry passed its checks (stage checked)". Blind rounds: 3 rounds, round 1 cutoff 1 Dec 22:28:02 UTC. Deadline 2 Dec 14:30 UTC; result due at latest 24 Dec 18:30 UTC.
